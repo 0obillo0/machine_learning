@@ -9,8 +9,7 @@
 
 @font-face {
     font-family: 'annieFm_expand';
-    src: url('../fonts/annieFm_expand.woff2') format('woff2'),
-         url('../fonts/Afont114598038.ttf') format('truetype');
+    src: url('../fonts/Afont114598038.ttf') format('truetype');
     font-display: swap;
 }
 
